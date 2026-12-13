@@ -2,6 +2,8 @@
 
 An Angular storefront exercise with a product catalogue, shopping cart and checkout forms.
 
+> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project. [SportsStore](https://github.com/Sunagatov/SportsStore) contains the earlier Angular scaffold.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -55,13 +57,3 @@ automatically switch to this API.
 - [Store UI](src/app/store): catalogue, cart and checkout components.
 - [Models](src/app/model): products, cart, orders and the static data source.
 - [Mock data](data.js) and [middleware](authMiddleware.js): JSON Server support.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
